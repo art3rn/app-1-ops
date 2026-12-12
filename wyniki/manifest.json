@@ -1,0 +1,204 @@
+{
+  "jenkins_version": "2.580.1",
+  "job": "DIM-PIPELINE-1-9",
+  "type": "Pipeline from SCM",
+  "repository": "https://github.com/art3rn/app-1-ops",
+  "scm_branch": "main",
+  "script_path": "Jenkinsfile",
+  "timeriddle_branch": "master",
+  "timeriddle_commit": "4d101c5765c985069e0a4b04aeec36425b120e6f",
+  "builds": [
+    {
+      "number": 1,
+      "result": "FAILURE",
+      "parameters": {},
+      "commits": [],
+      "stages": [],
+      "log": "wyniki/build-1.txt",
+      "url": "http://localhost:8080/job/DIM-PIPELINE-1-9/1/"
+    },
+    {
+      "number": 2,
+      "result": "SUCCESS",
+      "parameters": {},
+      "commits": [
+        "626d9763b955a1c75b29b549081d3aec03453595"
+      ],
+      "stages": [
+        {
+          "name": "Declarative: Checkout SCM",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Build",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Test",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Deploy",
+          "observed_in_console": "executed"
+        }
+      ],
+      "log": "wyniki/build-2.txt",
+      "url": "http://localhost:8080/job/DIM-PIPELINE-1-9/2/"
+    },
+    {
+      "number": 3,
+      "result": "SUCCESS",
+      "parameters": {},
+      "commits": [
+        "326a89f5c7adec533ca14a69368dc2b520c0eaed"
+      ],
+      "stages": [
+        {
+          "name": "Declarative: Checkout SCM",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Example",
+          "observed_in_console": "executed"
+        }
+      ],
+      "log": "wyniki/build-3.txt",
+      "url": "http://localhost:8080/job/DIM-PIPELINE-1-9/3/"
+    },
+    {
+      "number": 4,
+      "result": "SUCCESS",
+      "parameters": {
+        "GREETING": "Cześć",
+        "BRANCH": "dev"
+      },
+      "commits": [
+        "326a89f5c7adec533ca14a69368dc2b520c0eaed"
+      ],
+      "stages": [
+        {
+          "name": "Declarative: Checkout SCM",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Example",
+          "observed_in_console": "executed"
+        }
+      ],
+      "log": "wyniki/build-4.txt",
+      "url": "http://localhost:8080/job/DIM-PIPELINE-1-9/4/"
+    },
+    {
+      "number": 5,
+      "result": "SUCCESS",
+      "parameters": {
+        "GREETING": "Hello",
+        "BRANCH": "dev"
+      },
+      "commits": [
+        "0fcb6f38af182126d3a85763fc5d96b6425de00a"
+      ],
+      "stages": [
+        {
+          "name": "Declarative: Checkout SCM",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Example",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Build",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Test",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Deploy",
+          "observed_in_console": "executed"
+        }
+      ],
+      "log": "wyniki/build-5.txt",
+      "url": "http://localhost:8080/job/DIM-PIPELINE-1-9/5/"
+    },
+    {
+      "number": 6,
+      "result": "SUCCESS",
+      "parameters": {
+        "GREETING": "Hello",
+        "BRANCH": "dev",
+        "DEPLOY": false
+      },
+      "commits": [
+        "0fcb6f38af182126d3a85763fc5d96b6425de00a"
+      ],
+      "stages": [
+        {
+          "name": "Declarative: Checkout SCM",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Example",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Build",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Test",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Deploy",
+          "observed_in_console": "skipped"
+        }
+      ],
+      "log": "wyniki/build-6.txt",
+      "url": "http://localhost:8080/job/DIM-PIPELINE-1-9/6/"
+    },
+    {
+      "number": 7,
+      "result": "SUCCESS",
+      "parameters": {
+        "GREETING": "Cześć",
+        "BRANCH": "master",
+        "DEPLOY": true
+      },
+      "commits": [
+        "60ff408133e624624a9a8af810fcd3c6e731f98c",
+        "4d101c5765c985069e0a4b04aeec36425b120e6f"
+      ],
+      "stages": [
+        {
+          "name": "Declarative: Checkout SCM",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Checkout",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Example",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Build",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Test",
+          "observed_in_console": "executed"
+        },
+        {
+          "name": "Deploy",
+          "observed_in_console": "executed"
+        }
+      ],
+      "log": "wyniki/build-7.txt",
+      "url": "http://localhost:8080/job/DIM-PIPELINE-1-9/7/"
+    }
+  ]
+}

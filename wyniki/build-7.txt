@@ -1,0 +1,92 @@
+Started by user admin
+Obtained Jenkinsfile from git https://github.com/art3rn/app-1-ops.git
+[Pipeline] Start of Pipeline
+[Pipeline] node
+Running on Jenkins in ${WORKSPACES}/DIM-PIPELINE-1-9
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Declarative: Checkout SCM)
+[Pipeline] checkout
+Selected Git installation does not exist. Using Default
+The recommended git tool is: NONE
+No credentials specified
+ > git rev-parse --resolve-git-dir ${WORKSPACES}/DIM-PIPELINE-1-9/.git # timeout=10
+Fetching changes from the remote Git repository
+ > git config remote.origin.url https://github.com/art3rn/app-1-ops.git # timeout=10
+Fetching upstream changes from https://github.com/art3rn/app-1-ops.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.50.1 (Apple Git-155)'
+ > git fetch --tags --force --progress -- https://github.com/art3rn/app-1-ops.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision 60ff408133e624624a9a8af810fcd3c6e731f98c (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f 60ff408133e624624a9a8af810fcd3c6e731f98c # timeout=10
+Commit message: "Zadanie 8: pobieranie TimeRiddle przez Git"
+ > git rev-list --no-walk 0fcb6f38af182126d3a85763fc5d96b6425de00a # timeout=10
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] withEnv
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Checkout)
+[Pipeline] dir
+Running in ${WORKSPACES}/DIM-PIPELINE-1-9/TimeRiddle
+[Pipeline] {
+[Pipeline] git
+The recommended git tool is: NONE
+No credentials specified
+Cloning the remote Git repository
+Cloning repository https://github.com/PeterPorzuczek/TimeRiddle.git
+ > git init ${WORKSPACES}/DIM-PIPELINE-1-9/TimeRiddle # timeout=10
+Fetching upstream changes from https://github.com/PeterPorzuczek/TimeRiddle.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.50.1 (Apple Git-155)'
+ > git fetch --tags --force --progress -- https://github.com/PeterPorzuczek/TimeRiddle.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git config remote.origin.url https://github.com/PeterPorzuczek/TimeRiddle.git # timeout=10
+ > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+Avoid second fetch
+ > git rev-parse refs/remotes/origin/master^{commit} # timeout=10
+Checking out Revision 4d101c5765c985069e0a4b04aeec36425b120e6f (refs/remotes/origin/master)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f 4d101c5765c985069e0a4b04aeec36425b120e6f # timeout=10
+ > git branch -a -v --no-abbrev # timeout=10
+ > git checkout -b master 4d101c5765c985069e0a4b04aeec36425b120e6f # timeout=10
+Commit message: "Fix indentation for Groovy script tag"
+First time build. Skipping changelog.
+[Pipeline] sh
++ git rev-parse HEAD
+4d101c5765c985069e0a4b04aeec36425b120e6f
+[Pipeline] }
+[Pipeline] // dir
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Example)
+[Pipeline] echo
+Cześć, we are building the master branch.
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Build)
+[Pipeline] echo
+Budowanie aplikacji...
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Test)
+[Pipeline] echo
+Testowanie aplikacji...
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Deploy)
+[Pipeline] echo
+Wdrażanie aplikacji...
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // withEnv
+[Pipeline] }
+[Pipeline] // node
+[Pipeline] End of Pipeline
+Finished: SUCCESS

@@ -1,0 +1,41 @@
+Started by user admin
+Obtained Jenkinsfile from git https://github.com/art3rn/app-1-ops.git
+[Pipeline] Start of Pipeline
+[Pipeline] node
+Running on Jenkins in ${WORKSPACES}/DIM-PIPELINE-1-9
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Declarative: Checkout SCM)
+[Pipeline] checkout
+Selected Git installation does not exist. Using Default
+The recommended git tool is: NONE
+No credentials specified
+ > git rev-parse --resolve-git-dir ${WORKSPACES}/DIM-PIPELINE-1-9/.git # timeout=10
+Fetching changes from the remote Git repository
+ > git config remote.origin.url https://github.com/art3rn/app-1-ops.git # timeout=10
+Fetching upstream changes from https://github.com/art3rn/app-1-ops.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.50.1 (Apple Git-155)'
+ > git fetch --tags --force --progress -- https://github.com/art3rn/app-1-ops.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git rev-parse refs/remotes/origin/main^{commit} # timeout=10
+Checking out Revision 326a89f5c7adec533ca14a69368dc2b520c0eaed (refs/remotes/origin/main)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f 326a89f5c7adec533ca14a69368dc2b520c0eaed # timeout=10
+Commit message: "Zadanie 4: parametry GREETING i BRANCH"
+ > git rev-list --no-walk 326a89f5c7adec533ca14a69368dc2b520c0eaed # timeout=10
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] withEnv
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Example)
+[Pipeline] echo
+Cześć, we are building the dev branch.
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // withEnv
+[Pipeline] }
+[Pipeline] // node
+[Pipeline] End of Pipeline
+Finished: SUCCESS
