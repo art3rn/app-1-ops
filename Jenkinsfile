@@ -6,6 +6,14 @@ pipeline {
         booleanParam(name: 'DEPLOY', defaultValue: true, description: 'Czy uruchomić etap wdrożenia?')
     }
     stages {
+        stage('Checkout') {
+            steps {
+                dir('TimeRiddle') {
+                    git url: 'https://github.com/PeterPorzuczek/TimeRiddle.git', branch: 'master'
+                    sh 'git rev-parse HEAD'
+                }
+            }
+        }
         stage('Example') {
             steps {
                 echo "${params.GREETING}, we are building the ${params.BRANCH} branch."
